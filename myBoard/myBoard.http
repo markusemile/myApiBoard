@@ -1,0 +1,6 @@
+@myBoard_HostAddress = http://localhost:5270
+
+GET {{myBoard_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
